@@ -246,7 +246,7 @@ text_sensor:
       name: "IP Address"
   - platform: template
     id: rc_id_rx
-    name: "RC ID (RX)""
+    name: "RC ID (RX)"
     icon: "mdi:identifier"
 
 packages:
