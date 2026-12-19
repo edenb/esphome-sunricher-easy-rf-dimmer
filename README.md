@@ -5,7 +5,7 @@
 This project lets you control compatible Sunricher Easy RF / Totallux 868 MHz dimmers from Home Assistant using an **ESP32-C3 Super Mini** and a **CC1101 868 MHz RF module**. It is intended for users who want to integrate an 868 MHz Sunricher Easy RF LED dimmer or remote receiver into Home Assistant with ESPHome, without needing a custom ESPHome component.
 
 > [!WARNING]
-> This configuration was created by analyzing signals from a remote and testing messages with a dimmer. Other Easy RF dimmers, remotes, or regional versions may behave differently. If something does not work as expected, please [open an issue](https://github.com/edenb/esphome-sunricher-easy-dimmer/issues) with your hardware details.
+> This configuration was created by analyzing signals from a remote and testing messages with a dimmer. Other Easy RF dimmers, remotes, or regional versions may behave differently. If something does not work as expected, please [open an issue](https://github.com/edenb/esphome-sunricher-easy-rf-dimmer/issues) with your hardware details.
 
 ## Who should use this project?
 
